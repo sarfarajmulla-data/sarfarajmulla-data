@@ -1,39 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
-  <title id="title">Sarfaraj Mulla — Emerald and Midnight profile banner</title>
-  <desc id="description">A midnight-green banner introducing Sarfaraj Mulla and cycling through interests in AI, data science, and product engineering.</desc>
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#101c18"/>
-      <stop offset="1" stop-color="#080d0c"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#34d399"/>
-      <stop offset="1" stop-color="#6ee7b7"/>
-    </linearGradient>
-    <radialGradient id="halo">
-      <stop offset="0" stop-color="#34d399" stop-opacity=".16"/>
-      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect width="1200" height="340" rx="18" fill="url(#background)"/>
-  <circle cx="1000" cy="170" r="290" fill="url(#halo)"/>
-  <g fill="none" stroke="#a7f3d0" stroke-opacity=".08">
-    <path d="M770 0v340M850 0v340M930 0v340M1010 0v340M1090 0v340M1170 0v340"/>
-    <path d="M720 50h480M720 110h480M720 170h480M720 230h480M720 290h480"/>
-  </g>
-  <path d="M0 315h1200" stroke="url(#accent)" stroke-opacity=".65"/>
-  <circle cx="930" cy="170" r="72" fill="none" stroke="#34d399" stroke-opacity=".19"/>
-  <circle cx="930" cy="170" r="48" fill="none" stroke="#6ee7b7" stroke-opacity=".28"/>
-  <circle cx="930" cy="170" r="5" fill="#6ee7b7">
-    <animate attributeName="opacity" values=".5;1;.5" dur="3s" repeatCount="indefinite"/>
-  </circle>
-  <text x="84" y="126" fill="#e6f4ed" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="54" font-weight="650" letter-spacing="-1.5">Sarfaraj Mulla</text>
-  <text x="87" y="166" fill="#a7b8af" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="18" letter-spacing="2">COMPUTER SCIENCE · DATA SCIENCE · VIT VELLORE</text>
-  <path d="M87 198h44" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
-  <text x="87" y="240" fill="#6ee7b7" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="16" letter-spacing="1.5">EXPLORING</text>
-  <g fill="#d2e2da" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="23">
-    <text x="87" y="277">AI &amp; machine learning<animate attributeName="opacity" values="1;1;0;0;0;1" keyTimes="0;.32;.35;.98;.99;1" dur="12s" repeatCount="indefinite"/></text>
-    <text x="87" y="277" opacity="0">Data science &amp; environmental intelligence<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.32;.35;.65;.68;1" dur="12s" repeatCount="indefinite"/></text>
-    <text x="87" y="277" opacity="0">Full-stack product engineering<animate attributeName="opacity" values="0;0;0;0;1;1" keyTimes="0;.65;.68;.98;.99;1" dur="12s" repeatCount="indefinite"/></text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Sarfaraj Mulla | Computer Science and Data Science</title>
+<desc id="desc">A midnight and emerald portfolio banner with a geometric monogram, orbit lines, and a focus on software, AI, and data.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071511"/><stop offset=".55" stop-color="#0b211a"/><stop offset="1" stop-color="#06100e"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#34d399"/><stop offset="1" stop-color="#a7f3d0"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#10b981" stop-opacity=".25"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a7f3d0" opacity=".16"/></pattern>
+</defs>
+<rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="420" rx="24" fill="url(#dots)"/>
+<circle cx="970" cy="195" r="330" fill="url(#glow)"/>
+<g fill="none" stroke="#6ee7b7" opacity=".13"><circle cx="970" cy="195" r="95"/><circle cx="970" cy="195" r="150"/><circle cx="970" cy="195" r="215"/><path d="M700 195h500M970 0v420M780 5l380 380M780 385 1160 5"/></g>
+<g transform="translate(830 70)"><rect width="270" height="250" rx="28" fill="#0b1d17" stroke="#34d399" stroke-opacity=".35"/><path d="M48 180V68h38l49 67 49-67h38v112h-39v-53l-48 63-48-63v53z" fill="none" stroke="url(#edge)" stroke-width="8" stroke-linejoin="round"/><circle cx="220" cy="50" r="5" fill="#6ee7b7"/><circle cx="50" cy="210" r="3" fill="#34d399"/></g>
+<text x="76" y="105" fill="#6ee7b7" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="4">ENGINEERING • EXPLORATION • EXECUTION</text>
+<text x="72" y="190" fill="#f0fdf4" font-family="Inter,Arial,sans-serif" font-size="66" font-weight="750" letter-spacing="-2">Sarfaraj Mulla</text>
+<text x="77" y="235" fill="#b7cfc3" font-family="Inter,Arial,sans-serif" font-size="22">Computer Science &amp; Engineering · Data Science</text>
+<text x="77" y="270" fill="#91a99d" font-family="Inter,Arial,sans-serif" font-size="17">VIT Vellore  /  Building useful software and exploring intelligent systems.</text>
+<g font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600"><rect x="77" y="315" width="145" height="36" rx="18" fill="#12372a" stroke="#34d399" stroke-opacity=".55"/><text x="149" y="338" text-anchor="middle" fill="#a7f3d0">SOFTWARE</text><rect x="234" y="315" width="105" height="36" rx="18" fill="#12372a" stroke="#34d399" stroke-opacity=".55"/><text x="286" y="338" text-anchor="middle" fill="#a7f3d0">AI / ML</text><rect x="351" y="315" width="110" height="36" rx="18" fill="#12372a" stroke="#34d399" stroke-opacity=".55"/><text x="406" y="338" text-anchor="middle" fill="#a7f3d0">DATA</text><rect x="473" y="315" width="150" height="36" rx="18" fill="#12372a" stroke="#34d399" stroke-opacity=".55"/><text x="548" y="338" text-anchor="middle" fill="#a7f3d0">PRODUCTS</text></g>
+<path d="M0 405H1200" stroke="url(#edge)" stroke-width="3"/>
 </svg>
